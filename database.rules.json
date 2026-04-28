@@ -1,0 +1,11 @@
+{
+  "rules": {
+    ".read": "auth != null",
+    ".write": "auth != null",
+    "alerts": {
+      "$alertId": {
+        ".validate": "newData.hasChildren(['incidentId', 'severity', 'message', 'at'])"
+      }
+    }
+  }
+}

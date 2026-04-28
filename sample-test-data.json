@@ -1,0 +1,16 @@
+{
+  "incidents": [
+    {
+      "message": "Road accident near metro station",
+      "severity": "high",
+      "status": "accepted",
+      "priorityScore": 94
+    },
+    {
+      "message": "Suspicious package near mall entrance",
+      "severity": "medium",
+      "status": "en-route",
+      "priorityScore": 66
+    }
+  ]
+}
